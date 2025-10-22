@@ -1,3 +1,4 @@
+#import --pip install +(tk, tkcalendar, datetime)
 import tkinter as tk
 from tkinter import ttk, messagebox
 from tkcalendar import Calendar
